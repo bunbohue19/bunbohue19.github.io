@@ -30,6 +30,10 @@ Outside of work, I like playing games, reading detective books, and listening to
 - Master's student in Data Science, Hanoi University of Science and Technology
 - Engineer Degree in Information and Communication Technology, Hanoi University of Science and Technology
 
+## Publications
+
+- **Loc Nguyen**, Tung Doan, Tung Nguyen, Hong Vuong. "Improving Mini-batch Unbalanced Optimal Transport via Keypoint Guidance." *IEEE Access* (Q1), 2026.
+
 ## Additional
 
 - Best Presentation Award, Summer School 2023 on Modern Machine Learning: Foundations and Applications
