@@ -274,6 +274,16 @@ main {
   line-height: 1.25;
 }
 
+.education-list h3 a {
+  text-decoration: underline;
+  text-decoration-color: var(--blue);
+  text-underline-offset: 4px;
+}
+
+.education-list h3 a:hover {
+  color: var(--blue);
+}
+
 .timeline-body p,
 .system-grid p,
 .skill-groups p,
@@ -562,4 +572,12 @@ main {
 
 .system-grid article:nth-child(4) .icon {
   background: #ff8a65;
+}
+
+.education-list a.doi {
+  color: var(--blue);
+}
+
+.education-list a.doi:hover {
+  text-decoration: underline;
 }

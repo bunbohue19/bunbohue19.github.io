@@ -32,7 +32,7 @@ Outside of work, I like playing games, reading detective books, and listening to
 
 ## Publications
 
-- **Loc Nguyen**, Tung Doan, Tung Nguyen, Hong Vuong. "Improving Mini-batch Unbalanced Optimal Transport via Keypoint Guidance." *IEEE Access* (Q1), 2026.
+- **Loc Nguyen**, Tung Doan, Tung Nguyen, Hong Vuong. ["Improving Mini-batch Unbalanced Optimal Transport via Keypoint Guidance."](https://ieeexplore.ieee.org/document/11816065) *IEEE Access* (Q1), 2026. DOI: [10.1109/ACCESS.2026.3758401](https://doi.org/10.1109/ACCESS.2026.3758401)
 
 ## Additional
 
